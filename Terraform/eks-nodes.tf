@@ -47,6 +47,16 @@ resource "aws_vpc_security_group_ingress_rule" "cluster_from_nodes" {
   description                  = "Nodes to cluster API"
 }
 
+#port allow for frontend and backend of application
+resource "aws_vpc_security_group_ingress_rule" "application_ports" {
+  security_group_id = aws_security_group.nodes.id
+  cidr_ipv4         = "0.0.0.0/0"
+  ip_protocol       = "tcp"
+  from_port         = 30008
+  to_port           = 30009
+  description       = "Nodes to cluster API"
+}
+
 # Nodes to the internet (through NAT) for image pulls and AWS APIs
 resource "aws_vpc_security_group_egress_rule" "nodes_all_out" {
   security_group_id = aws_security_group.nodes.id
