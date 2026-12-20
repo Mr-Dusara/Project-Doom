@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
       - name: frontnd-container
-        image: dooms002/frontend:V47
+        image: dooms002/frontend:V49
         ports:
         - containerPort: 80
         env:
