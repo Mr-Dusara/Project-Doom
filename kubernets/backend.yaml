@@ -24,7 +24,7 @@ spec:
     spec:
       containers:
       - name: backnd-container
-        image: dooms002/backend:qa
+        image: dooms002/backend:V49
         ports:
         - containerPort: 8080
         env:
