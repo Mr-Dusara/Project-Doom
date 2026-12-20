@@ -53,7 +53,7 @@ resource "aws_vpc_security_group_ingress_rule" "application_ports" {
   cidr_ipv4         = "0.0.0.0/0"
   ip_protocol       = "tcp"
   from_port         = 30008
-  to_port           = 30009
+  to_port           = 30010
   description       = "Nodes to cluster API"
 }
 
