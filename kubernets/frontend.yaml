@@ -22,7 +22,7 @@ spec:
         - containerPort: 80
         env:
         - name: API_IP
-          value: "100.27.196.110"
+          value: "52.91.255.83"
 
 ---
 apiVersion: v1
