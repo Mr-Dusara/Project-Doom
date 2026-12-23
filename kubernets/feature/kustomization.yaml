@@ -1,0 +1,10 @@
+namespace: qa
+
+resources:
+  - ../base
+
+images:
+  - name: dooms002/backend
+    newTag: 'V49'
+  - name: dooms002/frontend
+    newTag: 'V49'

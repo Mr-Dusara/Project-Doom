@@ -2,7 +2,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: frontend
-  namespace: qa-namespace
+  # namespace: qa-namespace
   labels:
     app: frontend
 spec:
@@ -29,7 +29,7 @@ apiVersion: v1
 kind: Service
 metadata:
   name: frontnd-srv
-  namespace: qa-namespace
+  # namespace: qa-namespace
 spec:
   type: NodePort
   selector:

@@ -1,0 +1,19 @@
+namespace: prod
+
+resources:
+  - ../base
+
+images:
+  - name: dooms002/backend
+    newTag: 'V49'
+  - name: dooms002/frontend
+    newTag: 'V49'
+
+patches:
+  - target:
+      kind: Service
+      name: frontnd-srv 
+    patch: |-
+      - op: replace
+        path: /spec/ports/0/nodePort
+        value: 30004
