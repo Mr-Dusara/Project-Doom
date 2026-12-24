@@ -5,9 +5,9 @@ resources:
 
 images:
   - name: dooms002/backend
-    newTag: 'V49'
+    newTag: 'prod-V6'
   - name: dooms002/frontend
-    newTag: 'V49'
+    newTag: 'prod-V6'
 
 patches:
   - target:
