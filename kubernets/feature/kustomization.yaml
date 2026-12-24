@@ -5,6 +5,6 @@ resources:
 
 images:
   - name: dooms002/backend
-    newTag: 'V49'
+    newTag: 'V51'
   - name: dooms002/frontend
-    newTag: 'V49'
+    newTag: 'V51'
